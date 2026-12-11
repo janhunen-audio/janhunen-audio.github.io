@@ -76,7 +76,7 @@ body {
 }
 
 .signup {
-  margin: 0 0 clamp(2.75rem, 6vh, 4rem);
+  margin: 0;
 }
 
 .signup-label,
@@ -156,7 +156,7 @@ body {
 }
 
 .social {
-  margin: 0;
+  margin: clamp(1.5rem, 3.5vh, 2rem) 0 0;
 }
 
 .social a {
